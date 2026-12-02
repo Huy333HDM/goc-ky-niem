@@ -1,1 +1,0 @@
-# goc-ky-niem
